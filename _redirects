@@ -12,5 +12,6 @@
 /portal/yielding /portal/app 200
 /portal/groups /portal/app 200
 /portal/restaurant /portal/app 200
+/portal/forecast /portal/app 200
 /portal/help /portal/app 200
 /portal/email /portal/app 200
